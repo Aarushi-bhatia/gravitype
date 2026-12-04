@@ -10,7 +10,7 @@ from gravitype.core.paths import (
 
 DEFAULT_CONFIG = {
     "high_score": 0,
-    "theme": "dracula",
+    "theme": "dracula",  # Valid: dracula, nord, nord_light, tokyonight, gruvbox_dark, catppuccin, cyberspace, 80s_after_dark, solarized_dark
     "sound_enabled": True,
     "starting_lives": 3,
 }

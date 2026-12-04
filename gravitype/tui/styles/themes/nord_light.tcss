@@ -1,0 +1,10 @@
+$bg-color: #eceff4;
+$caret-color: #5e81ac;
+$main-color: #5e81ac;
+$sub-color: #a3b1c9;
+$sub-alt-color: #d8dee9;
+$text-color: #2e3440;
+$error-color: #bf616a;
+$error-extra-color: #a54242;
+$colorful-error-color: #bf616a;
+$colorful-error-extra-color: #a54242;

@@ -176,12 +176,12 @@ async def test_changing_theme_regenerates_the_stylesheet(app, isolated_home):
         await pilot.press("ctrl+s")
         await pilot.pause()
 
-        _main(app).query_one("#select-theme", Select).value = "nord"
+        _main(app).query_one("#select-theme", Select).value = "nord_light"
         await pilot.pause()
 
-        assert config.get("theme") == "nord"
+        assert config.get("theme") == "nord_light"
         assert (
-            "nord" in (isolated_home / "theme_active.tcss").read_text().splitlines()[0]
+            "nord_light" in (isolated_home / "theme_active.tcss").read_text().splitlines()[0]
         )
 
 

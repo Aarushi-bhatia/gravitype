@@ -71,7 +71,7 @@ uv run gravitype
 
 - Falling-word gameplay with difficulty that ramps up as you score
 - Two word categories: **Tech** and **General**, plus any custom sets you add
-- 7 colour themes (Dracula, Nord, Tokyo Night, Gruvbox, Catppuccin, Cyberspace, 80s After Dark)
+- 8 colour themes (Dracula, Nord, Nord Light, Tokyo Night, Gruvbox, Catppuccin, Cyberspace, 80s After Dark)
 - Configurable starting lives (3 / 5 / 8) and bell-on-miss sound
 - A winnable ending: reach level 27 and the run is won
 - Persistent high score
