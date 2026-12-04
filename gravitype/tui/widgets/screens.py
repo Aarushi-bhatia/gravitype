@@ -178,6 +178,7 @@ class SettingsScreen(Widget):
                     options=[
                         ("Dracula", "dracula"),
                         ("Nord", "nord"),
+                        ("Nord Light", "nord_light"),
                         ("Tokyo Night", "tokyonight"),
                         ("Gruvbox", "gruvbox_dark"),
                         ("Catppuccin", "catppuccin"),
