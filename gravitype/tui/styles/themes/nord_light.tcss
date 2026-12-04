@@ -1,0 +1,15 @@
+# Nord Light Theme
+background = #eceff4
+foreground = #2e3440
+main = #5e81ac
+accent = #5e81ac
+text = #2e3440
+primary = #5e81ac
+secondary = #81a1c1
+success = #a3be8c
+warning = #ebcb8b
+error = #bf616a
+border = #d8dee9
+highlight = #e5e9f0
+muted = #d8dee9
+selection = #d8dee9
