@@ -247,8 +247,9 @@ class GameScreen(Screen):
         header = self.query_one(HeaderWidget)
         board = self.query_one(GameBoard)
 
-        header.score = self.app.score
+        # Set level before score so score label can use the latest level
         header.level = self.app.level
+        header.score = self.app.score
         header.category = self.app.category
         header.lives = self.app.lives
         header.max_lives = config.get("starting_lives", 3)

@@ -18,8 +18,8 @@ class HeaderWidget(Widget):
     max_lives = reactive(3)
 
     def compose(self):
-        self.score_label = Label(" SCORE: 00000", classes="header-score")
-        self.info_label = Label(" LVL 1 |  TECH", classes="header-info")
+        self.score_label = Label(" SCORE: 00000 |  LVL 1", classes="header-score")
+        self.info_label = Label(" TECH", classes="header-info")
         self.lives_label = Label("  ", classes="header-lives")
 
         yield self.score_label
@@ -28,14 +28,16 @@ class HeaderWidget(Widget):
 
     def watch_score(self, new_score: int) -> None:
         if hasattr(self, "score_label"):
-            self.score_label.update(f" SCORE: {new_score:05d}")
+            self.score_label.update(f" SCORE: {new_score:05d} |  LVL {self.level}")
 
     def update_info(self) -> None:
         if hasattr(self, "info_label"):
-            self.info_label.update(f" LVL {self.level} |  {self.category.upper()}")
+            self.info_label.update(f" {self.category.upper()}")
 
     def watch_level(self, new_level: int) -> None:
         self.update_info()
+        if hasattr(self, "score_label"):
+            self.score_label.update(f" SCORE: {self.score:05d} |  LVL {new_level}")
 
     def watch_category(self, new_category: str) -> None:
         self.update_info()
