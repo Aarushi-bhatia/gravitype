@@ -71,7 +71,7 @@ uv run gravitype
 
 - Falling-word gameplay with difficulty that ramps up as you score
 - Two word categories: **Tech** and **General**, plus any custom sets you add
-- 7 colour themes (Dracula, Nord, Tokyo Night, Gruvbox, Catppuccin, Cyberspace, 80s After Dark)
+- 8 colour themes (Dracula, Nord, Nord Light, Tokyo Night, Gruvbox, Catppuccin, Cyberspace, 80s After Dark)
 - Configurable starting lives (3 / 5 / 8) and bell-on-miss sound
 - A winnable ending: reach level 27 and the run is won
 - Persistent high score
@@ -202,6 +202,17 @@ gravitype/
 ```
 
 Themes work by concatenation: on startup `generate_theme_file()` writes the selected theme's variables plus `base.tcss` into `~/.gravitype/theme_active.tcss`, and hands that path to Textual as the app's stylesheet. It is written outside the package so an installed, read-only copy still works, and it is safe to delete — it regenerates on next launch. Adding a theme means dropping a new `.tcss` of variables into `themes/` and adding it to the Settings dropdown.
+
+### Included themes
+
+- Dracula
+- Nord
+- Nord Light
+- Tokyo Night
+- Gruvbox
+- Catppuccin
+- Cyberspace
+- 80s After Dark
 
 ## Contributing
 
